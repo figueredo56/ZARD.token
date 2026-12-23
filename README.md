@@ -1,4 +1,3 @@
-
 <div align="center">
 
 ![ZARD](https://raw.githubusercontent.com/figueredo56/ZARD.token/ab5ba9b45b8275e1547c026be754e77828a073a0/228-sin-t%C3%ADtulo_20260824215207%20(1).svg)
@@ -7,18 +6,18 @@
 
 # 🚀 ZAARD INNOVATION — CORE WEB3 PROTOCOL & DEFI ECOSYSTEM
 
-[![Contrato ZARD BSC](https://img.shields.io/badge/Contrato%20ZARD-BscScan%20Verificado-F3BA2F?style=for-the-badge&logo=binance)](https://bscscan.com/token/0xE2879d1172215E728472D7827586bd2796aFA3fB)
+[![Contrato ZARD BSC](https://img.shields.io/badge/Contrato%20ZARD-BscScan%20Verificado-F3BA2F?style=for-the-badge&logo=binance)](https://bscscan.com/token/0xDC62a248cF9b7CB4B6fAec75b3589D7B5d4B4491)
 [![DApp Oficial](https://img.shields.io/badge/DApp-Sitio%20Web%20Oficial-00ffcc?style=for-the-badge&logo=googlechrome&logoColor=black)](https://figueredo56.github.io/DAIoficial/)
 [![ZAARD Tracker](https://img.shields.io/badge/DApp-ZAARD%20Tracker-4E5EE4?style=for-the-badge&logo=chartdotjs&logoColor=white)](https://figueredo56.github.io/zaard-tracker/)
 [![Nexus Wallet](https://img.shields.io/badge/DApp-Nexus%20Wallet-8B5CF6?style=for-the-badge&logo=walletconnect&logoColor=white)](https://figueredo56.github.io/zaard-wallet/)
-[![Binance Web3](https://img.shields.io/badge/Binance%20Web3-Acceso%20Directo-F0B90B?style=for-the-badge&logo=binance&logoColor=black)](https://app.binance.com/uni-qr/web3-token-details?utm_medium=share&tokenCA=0xE2879d1172215E728472D7827586bd2796aFA3fB&binanceChainId=56&chain=bsc)
-[![Ownership Renounced](https://img.shields.io/badge/Ownership-Renounced%20(Immutable)-10B981?style=for-the-badge&logo=shield&logoColor=white)](https://bscscan.com/tx/0x11eb4b8ed29ee60af03f669eb2d9efa1602d6f294cea47ddc1de964025e4863b)
+[![Binance Web3](https://img.shields.io/badge/Binance%20Web3-Acceso%20Directo-F0B90B?style=for-the-badge&logo=binance&logoColor=black)](https://app.binance.com/uni-qr/web3-token-details?utm_medium=share&tokenCA=0xDC62a248cF9b7CB4B6fAec75b3589D7B5d4B4491&binanceChainId=56&chain=bsc)
+[![Ownership Renounced](https://img.shields.io/badge/Ownership-Renounced%20(Immutable)-10B981?style=for-the-badge&logo=shield&logoColor=white)](https://bscscan.com/address/0xDC62a248cF9b7CB4B6fAec75b3589D7B5d4B4491#readContract)
 
 <p align="center">
   <b>Infraestructura descentralizada de alta ingeniería financiera, tokenomía algorítmica, tokenización NFT y herramientas DeFi integradas sobre BNB Smart Chain (BSC). Impulsado por el motor criptográfico $ZARD bajo el sello tecnológico de XENOCRYPT.</b>
 </p>
 
-[🌐 Sitio Web Oficial](https://figueredo56.github.io/DAIoficial/) · [💬 Telegram VIP](https://t.me/+Cjo5z_yXcdwzYjM5) · [📊 Binance Web3](https://app.binance.com/uni-qr/web3-token-details?utm_medium=share&tokenCA=0xE2879d1172215E728472D7827586bd2796aFA3fB&binanceChainId=56&chain=bsc) · [📈 Live Tracker](https://figueredo56.github.io/zaard-tracker/) · [💼 Nexus Wallet](https://figueredo56.github.io/zaard-wallet/)
+[🌐 Sitio Web Oficial](https://figueredo56.github.io/DAIoficial/) · [💬 Telegram VIP](https://t.me/+Cjo5z_yXcdwzYjM5) · [📊 Binance Web3](https://app.binance.com/uni-qr/web3-token-details?utm_medium=share&tokenCA=0xDC62a248cF9b7CB4B6fAec75b3589D7B5d4B4491&binanceChainId=56&chain=bsc) · [📈 Live Tracker](https://figueredo56.github.io/zaard-tracker/) · [💼 Nexus Wallet](https://figueredo56.github.io/zaard-wallet/)
 
 ---
 
@@ -53,28 +52,16 @@ El token `$ZARD` constituye el **token motor y combustible transaccional** de to
 
 | Parámetro Arquitectónico | Especificación Técnica en Mainnet |
 | :--- | :--- |
-| **Nombre del Token** | ZAARD INNOVATION |
+| **Nombre del Token** | ZARD |
 | **Símbolo Ticker** | `$ZARD` |
-| **Estándar de Token** | BEP-20 (Optimized Standard) |
+| **Estándar de Token** | BEP-20 (OpenZeppelin v5.0.0) |
+| **Suministro Inicial** | 1,000,000 ZARD |
 | **Precisión Decimal** | 18 Decimals |
 | **Red / Chain ID** | BNB Smart Chain (BSC) / Chain ID: 56 |
-| **Contrato Inteligente Oficial** | [`0xE2879d1172215E728472D7827586bd2796aFA3fB`](https://bscscan.com/token/0xE2879d1172215E728472D7827586bd2796aFA3fB) |
-| **Arquitectura de Seguridad** | OpenZeppelin Contracts (AccessControl, SafeMath) |
-| **Gobernanza / Control** | [Ownership Renounced (Tx Hash)](https://bscscan.com/tx/0x11eb4b8ed29ee60af03f669eb2d9efa1602d6f294cea47ddc1de964025e4863b) |
-| **Verificación en Explores** | [Código Fuente 100% Verificado en BscScan](https://bscscan.com/address/0xE2879d1172215E728472D7827586bd2796aFA3fB#code) |
-
----
-
-## ✍️ Certificación y Firma Criptográfica Verificada
-
-<p align="center">
-  <a href="https://etherscan.io/verifySig/342019" target="_blank">
-    <img src="https://photos.pinksale.finance/file/pinksale-logo-upload/1794782255504-914ffc2f0b1ba7ab94be7a738923ede0.png" alt="Firma Verificada ZAARD" width="420" style="border-radius: 14px; border: 2px solid #6366F1; box-shadow: 0 0 20px rgba(99,102,241,0.5);" />
-  </a>
-</p>
-<p align="center">
-  <b>🔑 <a href="https://etherscan.io/verifySig/342019">Haz clic sobre la imagen o aquí para validar la Firma Criptográfica Oficial de Autoría y Despliegue</a></b>
-</p>
+| **Contrato Inteligente Oficial** | [`0xDC62a248cF9b7CB4B6fAec75b3589D7B5d4B4491`](https://bscscan.com/token/0xDC62a248cF9b7CB4B6fAec75b3589D7B5d4B4491) |
+| **Arquitectura de Seguridad** | OpenZeppelin Contracts (ERC20, Ownable) |
+| **Gobernanza / Control** | [Ownership Renounced / Read Contract](https://bscscan.com/address/0xDC62a248cF9b7CB4B6fAec75b3589D7B5d4B4491#readContract) |
+| **Verificación en Explorador** | [Código Fuente en BscScan](https://bscscan.com/address/0xDC62a248cF9b7CB4B6fAec75b3589D7B5d4B4491#code) |
 
 ---
 
@@ -141,7 +128,7 @@ El ecosistema **ZAARD INNOVATION** está diseñado con una arquitectura financie
 Haz clic en los siguientes botones oficiales para ejecutar tus operaciones de swap directamente en BNB Smart Chain:
 
 ### 🟡 Swap de BNB a ZARD
-[![Swap BNB a ZARD](https://img.shields.io/badge/PancakeSwap-Comprar%20ZARD%20con%20BNB-F3BA2F?style=for-the-badge&logo=pancakeswap&logoColor=black)](https://pancakeswap.finance/swap?outputCurrency=0xE2879d1172215E728472D7827586bd2796aFA3fB)
+[![Swap BNB a ZARD](https://img.shields.io/badge/PancakeSwap-Comprar%20ZARD%20con%20BNB-F3BA2F?style=for-the-badge&logo=pancakeswap&logoColor=black)](https://pancakeswap.finance/swap?outputCurrency=0xDC62a248cF9b7CB4B6fAec75b3589D7B5d4B4491)
 
 ---
 
@@ -151,10 +138,9 @@ Haz clic en los siguientes botones oficiales para ejecutar tus operaciones de sw
 ---
 
 ### 🟣 Swap Directo ZARD ↔ PANGA (Rotación de Liquidez)
-[![Rotar ZARD a PANGA](https://img.shields.io/badge/PancakeSwap-Rotar%20ZARD%20a%20PANGA-6366F1?style=for-the-badge&logo=pancakeswap&logoColor=white)](https://pancakeswap.finance/swap?inputCurrency=0xE2879d1172215E728472D7827586bd2796aFA3fB&outputCurrency=0x4a6c3ea9e7132ad217c31f8252119f08c801366e)
----
+[![Rotar ZARD a PANGA](https://img.shields.io/badge/PancakeSwap-Rotar%20ZARD%20a%20PANGA-6366F1?style=for-the-badge&logo=pancakeswap&logoColor=white)](https://pancakeswap.finance/swap?inputCurrency=0xDC62a248cF9b7CB4B6fAec75b3589D7B5d4B4491&outputCurrency=0x4a6c3ea9e7132ad217c31f8252119f08c801366e)
 
-## 🛡️ Auditoría, Seguridad y
+---
 
 ## 🌐 Our Official Digital Presence
 
@@ -163,6 +149,7 @@ Stay connected with the true source of ZAARD innovation.
 * **🏠 Official Website:** [ZAARD WEB](https://figueredo56.github.io/DAIoficial/)
 * **🐦 Official X (Twitter):** [@ZAARD_ALX](https://x.com/ZAARD_ALX)
 * **💰 Binance User Profile (Founder/DAO):** [View on Binance](https://account.binance.com/register?ref=776427353&?registerChannel=user_center) (User ref: 776427353)
+
 ## 👤 Founder & Lead Developer
 Desarrollado por **Panga** - Founder de ZAARD INNOVATION.
 
@@ -176,7 +163,7 @@ Desarrollado por **Panga** - Founder de ZAARD INNOVATION.
 ---
 
 ### 🛡️ Liderazgo & Filosofía
-**Panga (Aracelis)**, Lead Developer de **ZAARD INNOVATION**.
+**Panga**, Lead Developer de **ZAARD INNOVATION**.
 *"Innovamos hoy, lideramos mañana. PANGA es nuestra declaración de guerra contra la opacidad. Seguridad y transparencia real."*
 
 ---
